@@ -14,8 +14,8 @@ Kõik arendame ning paralleelselt front-endi ja back-endi
 
 1. iteratsioon
 index.html - tere tulemast vms
-Sissekannete lisamine - Robert
-Esialgne kasutajaliidese disain - Kirke, Susanna
+Sissekannete lisamine - Kirke
+Esialgne kasutajaliidese disain - Kirke, Robert
 Kõikide sissekannete kuvamine - Kirke, Robert
 Sissekannete summeerimine - Susanna
 
