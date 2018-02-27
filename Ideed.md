@@ -1,7 +1,7 @@
-Ideed
-
-Leheküljed:
-Main page -timeline, timeline’ile lisada kohe uusi sissekandeid
-index ja sisselogimine
-Kasutaja loomine
-Statistika
+Ideed<br>
+<br>
+Leheküljed:<br>
+Main page -timeline, timeline’ile lisada kohe uusi sissekandeid<br>
+index ja sisselogimine<br>
+Kasutaja loomine<br>
+Statistika<br>
