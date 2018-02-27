@@ -1,9 +1,9 @@
-I iteratsioon
-
-User Story 1
-Identifitseerimata kasutaja saab lisada uue sissekande ehk kulutused, et lõpuks näha oma selle perioodi väljaminekuid.
-
-Task - uue sissekane lisamise html  (2) 25.02 - Kirke
+I iteratsioon<br>
+<br>
+User Story 1<br>
+Identifitseerimata kasutaja saab lisada uue sissekande ehk kulutused, et lõpuks näha oma selle perioodi väljaminekuid.<br>
+<br>
+Task - uue sissekane lisamise html  (2) 25.02 - Kirke<br>
 Task - andmebaasi ülesseadmine (4) 4.03 - Kirke
 Task - uue sissekande salvestamine andmebaasi (6) 4.03 - Susanna
 Task - uue sissekande kuvamine  (3) 4.03 - Robert
