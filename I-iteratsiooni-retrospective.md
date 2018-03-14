@@ -4,7 +4,7 @@
 - Pidev arendus
 ## Saame paremini teha
 - Kommunikatsioon - jagame takistus ja aitame teineteisel lahendada
-- Töödejaotust saab paremini teha - proaktiivsus
+- Töödejaotust saab paremini teha - proaktiivsus üleannete jagamisel ja tegemisel
 - Jagame tehtud ülesandeid
 ## Halvasti
 - Liiga palju aega boostrapile
