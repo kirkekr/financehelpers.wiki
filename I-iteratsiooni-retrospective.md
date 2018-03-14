@@ -8,4 +8,7 @@
 ## Halvasti
 - Liiga palju aega boostrapile
 - Funktsionaalsust on vähe
-- 
+## Jätkame samamoodi
+- Iganädalased koosolekud
+- Pidev arendus
+
