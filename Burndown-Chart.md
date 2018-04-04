@@ -1,1 +1,1 @@
-<a href="https://ibb.co/jEQTWc"><img src="https://preview.ibb.co/c2KYxH/IMG_3186.jpg" alt="IMG_3186" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>website for uploading photos</a><br />
+<a href="https://ibb.co/jEQTWc"><img src="https://preview.ibb.co/c2KYxH/IMG_3186.jpg" alt="IMG_3186" border="0"></a>
