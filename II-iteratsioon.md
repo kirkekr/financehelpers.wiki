@@ -1,17 +1,17 @@
 ### Eesmärgid:
-Andmebaas kõigile tööle
-Aurelia funktsionaalsuse kasutuselevõtmine
-Boostrap
-Uue sissekande lisamine
-Sissekannete kuvamine
-Statistikalehekülg
+Andmebaas kõigile tööle<br>
+Aurelia funktsionaalsuse kasutuselevõtmine<br>
+Boostrap<br>
+Uue sissekande lisamine <br>
+Sissekannete kuvamine <br>
+Statistikalehekülg <br>
 
 ### Meeskonnatöö
-Tähtajad
-Koos tegemised
-Pidev arendusprotsess
-Pidev õppimisprotsess
-Suurem osa eesmärkidest sai saavutatud, v.a statistikaleht
+Tähtajad <br>
+Koos tegemised <br>
+Pidev arendusprotsess <br>
+Pidev õppimisprotsess <br>
+Suurem osa eesmärkidest sai saavutatud, v.a statistikaleht <br>
 
 ### Saab paremini
 Kategoriseerimine
