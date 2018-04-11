@@ -29,11 +29,10 @@ Hoiatused/soovitused kliendile <br>
 Susanna
 - uue sissekande lisamine
 - index page andmete tõmbamine
-- java
+
 
 Kirke
 - statistikaleht (chart proovimine, lahendamine tabeliga)
 - bootstrap
-- aurelia
 - testimine
 
