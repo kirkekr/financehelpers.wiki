@@ -14,15 +14,15 @@ Pidev õppimisprotsess <br>
 Suurem osa eesmärkidest sai saavutatud, v.a statistikaleht <br>
 
 ### Saab paremini
-Kategoriseerimine
-Chart
-Kommunikatsioon
-Motivatsioonipuudusest üle saamine
+Kategoriseerimine<br>
+Chart <br>
+Kommunikatsioon <br>
+Motivatsioonipuudusest üle saamine <br>
 
 ### III iteratsioon
-Summeerimine/arvutused
-Statistikalehe edasiarendus, kategooriad
-Hoiatused/soovitused kliendile
+Summeerimine/arvutused <br>
+Statistikalehe edasiarendus, kategooriad <br>
+Hoiatused/soovitused kliendile <br>
 
 
 ### Tehtud töö
