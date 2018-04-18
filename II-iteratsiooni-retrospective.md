@@ -16,4 +16,4 @@
 ## Jätkame samamoodi
 - Lisame videote otsingufunktsionaalsuse
 - Pidev arendusprotsess
-- Meeskonna kokkousaamised
+- Meeskonna kokkusaamised
