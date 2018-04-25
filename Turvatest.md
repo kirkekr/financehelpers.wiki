@@ -1,6 +1,6 @@
 * Kasutaja sisselogimist ei ole tehtud.
 * Seachboxi ei ole lisatud.
-* Väärtust lisamisel:
+Väärtuste lisamisel:
 - kontrollib , et oleks numbrid.
 - täisarvud, lisada saab miinusega arve.
 - kuupäevade lisamsel peab olema õigs vormingus.
