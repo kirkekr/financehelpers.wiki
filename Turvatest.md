@@ -1,5 +1,5 @@
 * Kasutaja sisselogimist ei ole tehtud.
-* Seachboxi ei ole lisatud.
+* Seachboxi ei ole lisatud.<br>
 Väärtuste lisamisel:
 - kontrollib , et oleks numbrid.
 - täisarvud, lisada saab miinusega arve.
