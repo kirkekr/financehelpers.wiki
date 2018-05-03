@@ -1,4 +1,4 @@
 ### A/B testing
-Kasutasin sama toodet, aga erineva kujunduslahendusega.
-Leiti, et uuem kujundus oli arusaadavam.
-Soovitati lisamise nupp tõsta kõrgemale.
+Kasutasin sama toodet, aga erineva kujunduslahendusega.<br>
+Leiti, et uuem kujundus oli arusaadavam.<br>
+Soovitati lisamise nupp tõsta kõrgemale.<br>
