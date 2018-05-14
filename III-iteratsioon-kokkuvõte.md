@@ -1,8 +1,8 @@
 ### Eesmärgid
-Sisselogimine
-Lisamisel tagasiside
-Refaktoorimine
-Toote lõpetamine
+Sisselogimine<br>
+Lisamisel tagasiside<br>
+Refaktoorimine<br>
+Toote lõpetamine<br>
 ### Meeskonnatöö
-Üks liige lahkus grupist
-Vähem koos tegemist
+Üks liige lahkus grupist<br>
+Vähem koos tegemist<br>
