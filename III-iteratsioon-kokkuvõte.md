@@ -10,3 +10,4 @@ Vähem koos tegemist<br>
 ### Tehtud
 Lisamisel tagasiside -> alert - Kirke <br>
 Refaktoorimine - Kirke <br>
+Testimine - Kirke <br>
