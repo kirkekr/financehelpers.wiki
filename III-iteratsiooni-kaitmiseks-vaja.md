@@ -1,8 +1,8 @@
 ●Testimine<br>
-●Nt küsitlus mõne toote võimaluse vajaduse kohta (peab olema min 20 vastajat)<br>
-●Uue useri trackimine, kes ei ole enne seda programmi kasutanud (nt Hotjar, piisab ühest lindistusest)<br>
-●Muu toote testimine, nt miniatuurne A/B testing (10 + 10 kasutajat)<br>
- ●Testi tulemused ja järeldused (paar lõiku teksti) Wikisse<br>
+    _●Nt küsitlus mõne toote võimaluse vajaduse kohta (peab olema min 20 vastajat)<br>_
+    _●Uue useri trackimine, kes ei ole enne seda programmi kasutanud (nt Hotjar, piisab ühest lindistusest)<br>_
+    _●Muu toote testimine, nt miniatuurne A/B testing (10 + 10 kasutajat)<br>_
+    ●Testi tulemused ja järeldused (paar lõiku teksti) Wikisse<br>
 
 ●Iteratsiooniaruanne<br>
 ●Toote demo<br>
