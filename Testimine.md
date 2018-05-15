@@ -22,3 +22,5 @@ Tudengitest 72,7% protsenti vastajatest hoiab ülevaadte oma finantsasjadest jä
 Samamoodi vastas 72,7% vastajatest, et sooviksid kategoriseerida oma kulutusi. Samas 18,2 % vastajatest on nõus oma kulutis sisse kandma, ning 54,5% aravavad, et see oleneb rakendusest.<br>
 
 Küsimusele, kas oleks kasulik, kui rakendus annaks tagasisidet, kui olen mingi kategooria peale teatud summa kulutanud, mis eeldab kindlalt kõikide kategooriate eraldamist, siis vastasin 63,6% vastajatest, et see distsiplineeriks vähem kulutama ning 18,2% vastasid, et see võiks suunata väiksemale tarbimisele. <br>
+
+Küsitluse kokkuvõtteks võib öelda, et rakendusele on potensiaali ja vajadust, kuid olulisim on funktsionaalsus jätta lihtne kuid kindlalt toimiv. <br>
