@@ -1,2 +1,2 @@
 <a href="https://imgbb.com/"><img src="https://image.ibb.co/eQmGbJ/Class_diagram.png" alt="Class_diagram" border="0"></a>
-<a href="https://imgbb.com/"><img src="https://image.ibb.co/bT4PVd/Use_cases.png" alt="Use_cases" border="0"></a><br /><a target='_blank' href='https://deleteacc.com/facebook'>how to delete facebook account permanently</a><br />
+<a href="https://imgbb.com/"><img src="https://image.ibb.co/bT4PVd/Use_cases.png" alt="Use_cases" border="0"></a>
