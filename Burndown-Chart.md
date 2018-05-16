@@ -1,3 +1,3 @@
-<a href="https://ibb.co/hA1ABc"><img src="https://preview.ibb.co/igt1HH/IMG_3188.jpg" alt="IMG_3188" border="0"></a>
-Burndown on jaotatud ülesannete kaupa ning ajaliselt, kui kaua on aega kulunud võrreldes esialgse plaaniga.
-<a href="https://ibb.co/cCU9Gc"><img src="https://preview.ibb.co/ek5ibc/IMG_3241.jpg" alt="IMG_3241" border="0"></a>
+Burndown on jaotatud ülesannete punktide kaupa ning ajaliselt, kui kaua on aega kulunud võrreldes esialgse plaaniga.
+<a href="https://imgbb.com/"><img src="https://image.ibb.co/cwfyqd/Burndown_Chart.png" alt="Burndown_Chart" border="0"></a><br /><a target='_blank' href='https://deleteacc.com/facebook'>how to delete facebook account permanently</a><br />
+
